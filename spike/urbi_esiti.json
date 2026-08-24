@@ -1,0 +1,23 @@
+{
+  "comune": "www.comune.acquavivadisernia.is.it",
+  "base": "https://servizionline.comune.acquavivadisernia.is.it/urbi/progs/urp",
+  "db": "wt00034640",
+  "nodi_rilevanti": {
+    "Bandi di concorso": {
+      "programma": "ur1UR033",
+      "nodo": 23,
+      "url": "https://servizionline.comune.acquavivadisernia.is.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00034640&NodoSel=23"
+    },
+    "Bandi di gara in corso": {
+      "programma": "ur1UR033",
+      "nodo": 109,
+      "url": "https://servizionline.comune.acquavivadisernia.is.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00034640&NodoSel=109"
+    },
+    "Sovvenzioni, contributi, sussidi, vantaggi economici": {
+      "programma": "ur1UR033",
+      "nodo": 45,
+      "url": "https://servizionline.comune.acquavivadisernia.is.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=wt00034640&NodoSel=45"
+    }
+  },
+  "documenti": []
+}

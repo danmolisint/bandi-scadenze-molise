@@ -1,0 +1,72 @@
+[
+  {
+    "comune": "Cercemaggiore",
+    "host": "www.comune.cercemaggiore.cb.it",
+    "cms": "Halley",
+    "albo_atteso": "Halley",
+    "A": "OK",
+    "link_homepage": 43,
+    "candidati": 8,
+    "albo_su_dominio_terzo": true,
+    "B": "OK",
+    "sezione": "https://www.comune.cercemaggiore.cb.it/novita/avvisi/novita_697.html",
+    "pdf_diretti": 0,
+    "dettagli": 1,
+    "C": "NESSUN PDF"
+  },
+  {
+    "comune": "Casacalenda",
+    "host": "www.comune.casacalenda.cb.it",
+    "cms": "WP-AGID",
+    "albo_atteso": "URBI",
+    "A": "OK",
+    "link_homepage": 88,
+    "candidati": 6,
+    "albo_su_dominio_terzo": true,
+    "B": "OK",
+    "sezione": "https://servizionline.comune.casacalenda.cb.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1200318",
+    "pdf_diretti": 0,
+    "dettagli": 1,
+    "C": "NESSUN PDF"
+  },
+  {
+    "comune": "Baranello",
+    "host": "www.comune.baranello.cb.it",
+    "cms": "WP-AGID",
+    "albo_atteso": "Halley",
+    "A": "OK",
+    "link_homepage": 97,
+    "candidati": 7,
+    "albo_su_dominio_terzo": true,
+    "B": "OK",
+    "sezione": "https://comune.baranello.cb.it/novita",
+    "pdf_diretti": 0,
+    "dettagli": 9,
+    "C": "NESSUN PDF"
+  },
+  {
+    "comune": "Acquaviva Collecroce",
+    "host": "www.comune.acquavivacollecroce.cb.it",
+    "cms": "Municipium",
+    "albo_atteso": "HyperSIC",
+    "A": "OK",
+    "link_homepage": 102,
+    "candidati": 5,
+    "albo_su_dominio_terzo": true,
+    "B": "OK",
+    "sezione": "https://www.comune.acquavivacollecroce.cb.it/it/news?type=3",
+    "pdf_diretti": 0,
+    "dettagli": 64,
+    "C": "NESSUN PDF"
+  },
+  {
+    "comune": "Campobasso",
+    "host": "www.comune.campobasso.it",
+    "cms": "?",
+    "albo_atteso": "?",
+    "A": "NESSUN CANDIDATO",
+    "link_homepage": 0,
+    "candidati": 0,
+    "albo_su_dominio_terzo": false
+  }
+]

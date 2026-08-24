@@ -1,0 +1,32 @@
+# credenziali — mai nel repo
+.secrets/
+*.env
+!*.env.esempio
+
+# il database contiene oggetti di atti con nomi di persone fisiche:
+# pubblicarlo violerebbe la regola GDPR che ci siamo dati (Sez. 7 del design)
+data/*.db
+data/*.db-journal
+
+# output rigenerabili
+data/*.log
+data/messaggio_*.txt
+data/ultimo_aggiornamento.md
+sito/index.html
+
+# scarti di lavorazione
+__pycache__/
+*.pyc
+.DS_Store
+
+# ⚠️ Export completo dei dati: gli oggetti degli atti contengono NOMI DI PERSONE
+# FISICHE («Dott.ssa …», «Sig. …»). In un repo pubblico sarebbe la violazione
+# esatta che lo schema è fatto per impedire. Verificato: 18 occorrenze.
+# Resta versionato solo il gazetteer dei comuni, che è anagrafica di enti.
+db/002_dati.sql
+
+# Analisi di business e strategia: materiale privato, non pubblicabile
+strategia/
+
+# backup di lavorazione
+docs/specs/.v1-backup.md

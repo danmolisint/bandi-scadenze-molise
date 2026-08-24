@@ -1,0 +1,1090 @@
+[
+ {
+  "istat": "094004",
+  "nome": "Belmonte del Sannio",
+  "provincia": "IS",
+  "sito": "www.comune.belmontedelsannio.is.it",
+  "adattatore": "halley_eg",
+  "motivo": "programmi EG"
+ },
+ {
+  "istat": "070003",
+  "nome": "Bojano",
+  "provincia": "CB",
+  "sito": "www.comune.bojano.cb.it",
+  "adattatore": "halley_eg",
+  "motivo": "programmi EG"
+ },
+ {
+  "istat": "094044",
+  "nome": "Sant'Agapito",
+  "provincia": "IS",
+  "sito": "www.comune.sant-agapito.is.it",
+  "adattatore": "halley_eg",
+  "motivo": "programmi EG"
+ },
+ {
+  "istat": "094002",
+  "nome": "Agnone",
+  "provincia": "IS",
+  "sito": "www.comune.agnone.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094003",
+  "nome": "Bagnoli del Trigno",
+  "provincia": "IS",
+  "sito": "www.comune.bagnolideltrigno.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070002",
+  "nome": "Baranello",
+  "provincia": "CB",
+  "sito": "www.comune.baranello.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070005",
+  "nome": "Busso",
+  "provincia": "CB",
+  "sito": "www.comune.busso.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070008",
+  "nome": "Campodipietra",
+  "provincia": "CB",
+  "sito": "www.comune.campodipietra.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070009",
+  "nome": "Campolieto",
+  "provincia": "CB",
+  "sito": "www.comune.campolieto.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094006",
+  "nome": "Capracotta",
+  "provincia": "IS",
+  "sito": "www.comune.capracotta.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094008",
+  "nome": "Carpinone",
+  "provincia": "IS",
+  "sito": "www.comune.carpinone.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094012",
+  "nome": "Castel San Vincenzo",
+  "provincia": "IS",
+  "sito": "www.comune.castelsanvincenzo.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070014",
+  "nome": "Castellino del Biferno",
+  "provincia": "CB",
+  "sito": "www.comune.castellinodelbiferno.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070015",
+  "nome": "Castelmauro",
+  "provincia": "CB",
+  "sito": "www.comune.castelmauro.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094010",
+  "nome": "Castelpetroso",
+  "provincia": "IS",
+  "sito": "www.comune.castelpetroso.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070017",
+  "nome": "Cercemaggiore",
+  "provincia": "CB",
+  "sito": "www.comune.cercemaggiore.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094015",
+  "nome": "Chiauci",
+  "provincia": "IS",
+  "sito": "www.comune.chiauci.is.it/",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070019",
+  "nome": "Civitacampomarano",
+  "provincia": "CB",
+  "sito": "www.comune.civitacampomarano.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070021",
+  "nome": "Colletorto",
+  "provincia": "CB",
+  "sito": "www.comune.colletorto.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094018",
+  "nome": "Conca Casale",
+  "provincia": "IS",
+  "sito": "www.comune.concacasale.is.it/",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094019",
+  "nome": "Filignano",
+  "provincia": "IS",
+  "sito": "comune.filignano.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094020",
+  "nome": "Forlì del Sannio",
+  "provincia": "IS",
+  "sito": "www.comune.forlidelsannio.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070025",
+  "nome": "Gambatesa",
+  "provincia": "CB",
+  "sito": "www.comune.gambatesa.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070026",
+  "nome": "Gildone",
+  "provincia": "CB",
+  "sito": "www.comune.gildone.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070027",
+  "nome": "Guardialfiera",
+  "provincia": "CB",
+  "sito": "www.comune.guardialfiera.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070028",
+  "nome": "Guardiaregia",
+  "provincia": "CB",
+  "sito": "www.comune.guardiaregia.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070030",
+  "nome": "Jelsi",
+  "provincia": "CB",
+  "sito": "www.comune.jelsi.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070032",
+  "nome": "Limosano",
+  "provincia": "CB",
+  "sito": "www.comune.limosano.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070033",
+  "nome": "Lucito",
+  "provincia": "CB",
+  "sito": "www.comune.lucito.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070034",
+  "nome": "Lupara",
+  "provincia": "CB",
+  "sito": "www.comune.lupara.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070035",
+  "nome": "Macchia Valfortore",
+  "provincia": "CB",
+  "sito": "www.comune.macchiavalfortore.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070037",
+  "nome": "Matrice",
+  "provincia": "CB",
+  "sito": "www.comune.matrice.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070038",
+  "nome": "Mirabello Sannitico",
+  "provincia": "CB",
+  "sito": "www.comune.mirabellosannitico.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070039",
+  "nome": "Molise",
+  "provincia": "CB",
+  "sito": "www.comune.molise.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070040",
+  "nome": "Monacilioni",
+  "provincia": "CB",
+  "sito": "www.comune.monacilioni.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094028",
+  "nome": "Montaquila",
+  "provincia": "IS",
+  "sito": "www.comune.montaquila.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070042",
+  "nome": "Montecilfone",
+  "provincia": "CB",
+  "sito": "www.comune.montecilfone.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070043",
+  "nome": "Montefalcone nel Sannio",
+  "provincia": "CB",
+  "sito": "www.comune.montefalconenelsannio.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070047",
+  "nome": "Montorio nei Frentani",
+  "provincia": "CB",
+  "sito": "www.comune.montorioneifrentani.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070050",
+  "nome": "Palata",
+  "provincia": "CB",
+  "sito": "www.comune.palata.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094031",
+  "nome": "Pesche",
+  "provincia": "IS",
+  "sito": "www.comune.pesche.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070052",
+  "nome": "Petrella Tifernina",
+  "provincia": "CB",
+  "sito": "www.comune.petrellatifernina.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070053",
+  "nome": "Pietracatella",
+  "provincia": "CB",
+  "sito": "www.comune.pietracatella.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070054",
+  "nome": "Pietracupa",
+  "provincia": "CB",
+  "sito": "www.comune.pietracupa.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094036",
+  "nome": "Pizzone",
+  "provincia": "IS",
+  "sito": "www.comune.pizzone.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094037",
+  "nome": "Poggio Sannita",
+  "provincia": "IS",
+  "sito": "www.comune.poggiosannita.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070057",
+  "nome": "Riccia",
+  "provincia": "CB",
+  "sito": "www.comune.riccia.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094039",
+  "nome": "Rionero Sannitico",
+  "provincia": "IS",
+  "sito": "www.comune.rionerosannitico.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070058",
+  "nome": "Ripabottoni",
+  "provincia": "CB",
+  "sito": "www.comune.ripabottoni.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094040",
+  "nome": "Roccamandolfi",
+  "provincia": "IS",
+  "sito": "www.comune.roccamandolfi.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094041",
+  "nome": "Roccasicura",
+  "provincia": "IS",
+  "sito": "www.comune.roccasicura.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070060",
+  "nome": "Roccavivara",
+  "provincia": "CB",
+  "sito": "www.comune.roccavivara.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094042",
+  "nome": "Rocchetta a Volturno",
+  "provincia": "IS",
+  "sito": "www.comune.rocchettaavolturno.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070061",
+  "nome": "Rotello",
+  "provincia": "CB",
+  "sito": "www.comune.rotello.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070063",
+  "nome": "San Biase",
+  "provincia": "CB",
+  "sito": "comune.sanbiase.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070064",
+  "nome": "San Felice del Molise",
+  "provincia": "CB",
+  "sito": "www.comune.sanfelicedelmolise.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070066",
+  "nome": "San Giovanni in Galdo",
+  "provincia": "CB",
+  "sito": "www.comune.sangiovanniingaldo.cb.it/",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070067",
+  "nome": "San Giuliano del Sannio",
+  "provincia": "CB",
+  "sito": "www.comune.sangiulianodelsannio.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070068",
+  "nome": "San Giuliano di Puglia",
+  "provincia": "CB",
+  "sito": "www.comune.sangiulianodipuglia.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070069",
+  "nome": "San Martino in Pensilis",
+  "provincia": "CB",
+  "sito": "www.comune.sanmartinoinpensilis.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070071",
+  "nome": "San Polo Matese",
+  "provincia": "CB",
+  "sito": "www.comune.sanpolomatese.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070073",
+  "nome": "Sant'Angelo Limosano",
+  "provincia": "CB",
+  "sito": "www.comune.santangelolimosano.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070074",
+  "nome": "Sant'Elia a Pianisi",
+  "provincia": "CB",
+  "sito": "www.comune.santeliaapianisi.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094045",
+  "nome": "Santa Maria del Molise",
+  "provincia": "IS",
+  "sito": "www.comune.santamariadelmolise.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094048",
+  "nome": "Scapoli",
+  "provincia": "IS",
+  "sito": "www.comune.scapoli.is.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070075",
+  "nome": "Sepino",
+  "provincia": "CB",
+  "sito": "www.comune.sepino.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070076",
+  "nome": "Spinete",
+  "provincia": "CB",
+  "sito": "comune.spinete.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070080",
+  "nome": "Toro",
+  "provincia": "CB",
+  "sito": "www.comune.toro.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070081",
+  "nome": "Trivento",
+  "provincia": "CB",
+  "sito": "www.comune.trivento.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070082",
+  "nome": "Tufara",
+  "provincia": "CB",
+  "sito": "comune.tufara.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070083",
+  "nome": "Ururi",
+  "provincia": "CB",
+  "sito": "www.comune.ururi.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070084",
+  "nome": "Vinchiaturo",
+  "provincia": "CB",
+  "sito": "www.comune.vinchiaturo.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "070001",
+  "nome": "Acquaviva Collecroce",
+  "provincia": "CB",
+  "sito": "www.comune.acquavivacollecroce.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094001",
+  "nome": "Acquaviva d'Isernia",
+  "provincia": "IS",
+  "sito": "www.comune.acquavivadisernia.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070011",
+  "nome": "Casacalenda",
+  "provincia": "CB",
+  "sito": "www.comune.casacalenda.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070012",
+  "nome": "Casalciprano",
+  "provincia": "CB",
+  "sito": "www.comune.casalciprano.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070013",
+  "nome": "Castelbottaccio",
+  "provincia": "CB",
+  "sito": "www.comune.castelbottaccio.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094011",
+  "nome": "Castelpizzuto",
+  "provincia": "IS",
+  "sito": "www.comune.castelpizzuto.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070016",
+  "nome": "Castropignano",
+  "provincia": "CB",
+  "sito": "www.comune.castropignano.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070018",
+  "nome": "Cercepiccola",
+  "provincia": "CB",
+  "sito": "www.comune.cercepiccola.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070020",
+  "nome": "Colle d'Anchise",
+  "provincia": "CB",
+  "sito": "www.comunecolledanchise.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094017",
+  "nome": "Colli a Volturno",
+  "provincia": "IS",
+  "sito": "www.comune.colliavolturno.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070022",
+  "nome": "Duronia",
+  "provincia": "CB",
+  "sito": "www.comune.duronia.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070023",
+  "nome": "Ferrazzano",
+  "provincia": "CB",
+  "sito": "www.comune.ferrazzano.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094021",
+  "nome": "Fornelli",
+  "provincia": "IS",
+  "sito": "www.comune.fornelli.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070024",
+  "nome": "Fossalto",
+  "provincia": "CB",
+  "sito": "www.comune.fossalto.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094022",
+  "nome": "Frosolone",
+  "provincia": "IS",
+  "sito": "www.comune.frosolone.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070029",
+  "nome": "Guglionesi",
+  "provincia": "CB",
+  "sito": "www.comune.guglionesi.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094023",
+  "nome": "Isernia",
+  "provincia": "IS",
+  "sito": "www.comune.isernia.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094024",
+  "nome": "Longano",
+  "provincia": "IS",
+  "sito": "www.comune.longano.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094025",
+  "nome": "Macchia d'Isernia",
+  "provincia": "IS",
+  "sito": "www.comune.macchiadisernia.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094027",
+  "nome": "Miranda",
+  "provincia": "IS",
+  "sito": "www.comune.miranda.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070041",
+  "nome": "Montagano",
+  "provincia": "CB",
+  "sito": "www.comune.montagano.cb.it/",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070044",
+  "nome": "Montelongo",
+  "provincia": "CB",
+  "sito": "www.comune.montelongo.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094029",
+  "nome": "Montenero Val Cocchiara",
+  "provincia": "IS",
+  "sito": "www.comune.montenerovalcocchiara.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094030",
+  "nome": "Monteroduni",
+  "provincia": "IS",
+  "sito": "www.comune.monteroduni.is.it/",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070048",
+  "nome": "Morrone del Sannio",
+  "provincia": "CB",
+  "sito": "www.morronedelsannio.eu",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070049",
+  "nome": "Oratino",
+  "provincia": "CB",
+  "sito": "www.comune.oratino.cb.it/",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094032",
+  "nome": "Pescolanciano",
+  "provincia": "IS",
+  "sito": "www.comune.pescolanciano.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094033",
+  "nome": "Pescopennataro",
+  "provincia": "IS",
+  "sito": "www.comune.pescopennataro.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094034",
+  "nome": "Pettoranello del Molise",
+  "provincia": "IS",
+  "sito": "www.comune.pettoranellodelmolise.is.it/",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070055",
+  "nome": "Portocannone",
+  "provincia": "CB",
+  "sito": "www.comune.portocannone.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094038",
+  "nome": "Pozzilli",
+  "provincia": "IS",
+  "sito": "www.comune.pozzilli.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070056",
+  "nome": "Provvidenti",
+  "provincia": "CB",
+  "sito": "www.comune.provvidenti.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070070",
+  "nome": "San Massimo",
+  "provincia": "CB",
+  "sito": "www.comune.sanmassimo.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094043",
+  "nome": "San Pietro Avellana",
+  "provincia": "IS",
+  "sito": "www.comune.sanpietroavellana.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094047",
+  "nome": "Sant'Elena Sannita",
+  "provincia": "IS",
+  "sito": "www.comune.santelenasannita.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070072",
+  "nome": "Santa Croce di Magliano",
+  "provincia": "CB",
+  "sito": "www.comune.santacrocedimagliano.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094049",
+  "nome": "Sessano del Molise",
+  "provincia": "IS",
+  "sito": "www.comune.sessanodelmolise.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094050",
+  "nome": "Sesto Campano",
+  "provincia": "IS",
+  "sito": "www.comune.sestocampano.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070078",
+  "nome": "Termoli",
+  "provincia": "CB",
+  "sito": "www.comune.termoli.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070079",
+  "nome": "Torella del Sannio",
+  "provincia": "CB",
+  "sito": "www.comune.torelladelsannio.cb.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "094051",
+  "nome": "Vastogirardi",
+  "provincia": "IS",
+  "sito": "www.comune.vastogirardi.is.it",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070004",
+  "nome": "Bonefro",
+  "provincia": "CB",
+  "sito": "egov.hseweb.it/bonefro/hh/",
+  "adattatore": null,
+  "motivo": "homepage irraggiungibile (URLError)"
+ },
+ {
+  "istat": "070006",
+  "nome": "Campobasso",
+  "provincia": "CB",
+  "sito": "www.comune.campobasso.it",
+  "adattatore": null,
+  "motivo": "nessun fornitore riconosciuto"
+ },
+ {
+  "istat": "070007",
+  "nome": "Campochiaro",
+  "provincia": "CB",
+  "sito": "https://comune.campochiaro.cb.it/",
+  "adattatore": "urbi",
+  "motivo": "portale URBI"
+ },
+ {
+  "istat": "070010",
+  "nome": "Campomarino",
+  "provincia": "CB",
+  "sito": "www.comune.campomarino.cb.it",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "094005",
+  "nome": "Cantalupo nel Sannio",
+  "provincia": "IS",
+  "sito": "www.comune.cantalupo.is.it/",
+  "adattatore": "halley_eg",
+  "motivo": "programmi EG"
+ },
+ {
+  "istat": "094007",
+  "nome": "Carovilli",
+  "provincia": "IS",
+  "sito": "www.comunecarovilli.is.it",
+  "adattatore": null,
+  "motivo": "homepage irraggiungibile (URLError)"
+ },
+ {
+  "istat": "094009",
+  "nome": "Castel del Giudice",
+  "provincia": "IS",
+  "sito": "www.comune.casteldelgiudice.is.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "094013",
+  "nome": "Castelverrino",
+  "provincia": "IS",
+  "sito": "http://www.comune.castelverrino.is.it/",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094014",
+  "nome": "Cerro al Volturno",
+  "provincia": "IS",
+  "sito": "https://comune.cerroalvolturno.is.it/i/",
+  "adattatore": null,
+  "motivo": "nessun fornitore riconosciuto"
+ },
+ {
+  "istat": "094016",
+  "nome": "Civitanova del Sannio",
+  "provincia": "IS",
+  "sito": "www.comune.civitanovadelsannio.is.it",
+  "adattatore": null,
+  "motivo": "nessun fornitore riconosciuto"
+ },
+ {
+  "istat": "070031",
+  "nome": "Larino",
+  "provincia": "CB",
+  "sito": "http://www.comune.larino.cb.it/",
+  "adattatore": "halley_zf",
+  "motivo": "zf trovato per sonda (preferito a EG)"
+ },
+ {
+  "istat": "094026",
+  "nome": "Macchiagodena",
+  "provincia": "IS",
+  "sito": "http://www.comune.macchiagodena.is.it/",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070036",
+  "nome": "Mafalda",
+  "provincia": "CB",
+  "sito": "www.comune.mafalda.cb.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "070045",
+  "nome": "Montemitro",
+  "provincia": "CB",
+  "sito": "www.montemitrocomune.cb.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "070046",
+  "nome": "Montenero di Bisaccia",
+  "provincia": "CB",
+  "sito": "www.comune.montenerodibisaccia.cb.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "070051",
+  "nome": "Petacciato",
+  "provincia": "CB",
+  "sito": "https://www.comune.petacciato.cb.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "094035",
+  "nome": "Pietrabbondante",
+  "provincia": "IS",
+  "sito": "www.comunepietrabbondante.is.it",
+  "adattatore": null,
+  "motivo": "homepage irraggiungibile (URLError)"
+ },
+ {
+  "istat": "070059",
+  "nome": "Ripalimosani",
+  "provincia": "CB",
+  "sito": "https://comune.ripalimosani.cb.it/",
+  "adattatore": "halley_zf",
+  "motivo": "portale zf"
+ },
+ {
+  "istat": "070062",
+  "nome": "Salcito",
+  "provincia": "CB",
+  "sito": "www.comunedisalcito.it",
+  "adattatore": null,
+  "motivo": "nessun fornitore riconosciuto"
+ },
+ {
+  "istat": "070065",
+  "nome": "San Giacomo degli Schiavoni",
+  "provincia": "CB",
+  "sito": "https://www.comune.sangiacomo.cb.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "094046",
+  "nome": "Sant'Angelo del Pesco",
+  "provincia": "IS",
+  "sito": "www.comune.santangelodelpesco.is.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "070077",
+  "nome": "Tavenna",
+  "provincia": "CB",
+  "sito": "www.comune.tavenna.cb.it",
+  "adattatore": "municipium",
+  "motivo": "API Municipium"
+ },
+ {
+  "istat": "094052",
+  "nome": "Venafro",
+  "provincia": "IS",
+  "sito": "www.comune.venafro.is.it",
+  "adattatore": null,
+  "motivo": "nessun fornitore riconosciuto"
+ }
+]

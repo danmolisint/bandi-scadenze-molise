@@ -1,0 +1,46 @@
+{
+  "comune": "www.comune.campomarino.cb.it",
+  "base": "https://halleyweb.com/campomarino/zf/index.php",
+  "schede": [
+    {
+      "sezione": "determine",
+      "titolo": "Servizio Urbanistica reg.gen. 588 del 21/08/2026 PROGETTO SP",
+      "campi": {},
+      "n_allegati": 0,
+      "scadenza_campo": null,
+      "scadenze_testo": []
+    },
+    {
+      "sezione": "determine",
+      "titolo": "Servizio Affari Generali reg.gen. 586 del 20/08/2026 Calenda",
+      "campi": {},
+      "n_allegati": 0,
+      "scadenza_campo": null,
+      "scadenze_testo": []
+    },
+    {
+      "sezione": "determine",
+      "titolo": "Servizio Affari Generali reg.gen. 585 del 20/08/2026 Festivi",
+      "campi": {},
+      "n_allegati": 0,
+      "scadenza_campo": null,
+      "scadenze_testo": []
+    },
+    {
+      "sezione": "determine",
+      "titolo": "Servizio Affari Generali reg.gen. 584 del 20/08/2026 Svolgim",
+      "campi": {},
+      "n_allegati": 0,
+      "scadenza_campo": null,
+      "scadenze_testo": []
+    },
+    {
+      "sezione": "determine",
+      "titolo": "Servizio Affari Generali reg.gen. 583 del 20/08/2026 Svolgim",
+      "campi": {},
+      "n_allegati": 0,
+      "scadenza_campo": null,
+      "scadenze_testo": []
+    }
+  ]
+}

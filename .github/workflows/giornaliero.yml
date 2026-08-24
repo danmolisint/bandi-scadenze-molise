@@ -1,0 +1,75 @@
+name: Ciclo giornaliero
+
+on:
+  schedule:
+    - cron: "30 4 * * *"      # 06:30 in Italia d'estate, 05:30 d'inverno
+  workflow_dispatch:           # per lanciarlo a mano quando serve
+
+concurrency:
+  group: ciclo                 # mai due esecuzioni sovrapposte sullo stesso DB
+  cancel-in-progress: false
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330       # il limite del job è 6h; si resta sotto
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dipendenze
+        run: |
+          python -m pip install --upgrade pip
+          pip install pymupdf
+
+      # Il database NON sta nel repo (contiene nomi di persone negli oggetti
+      # degli atti). Si conserva nella cache fra un'esecuzione e l'altra:
+      # senza, ogni notte ripartirebbe da zero e la dedup non servirebbe a nulla.
+      - name: Recupera il database dalla cache
+        uses: actions/cache@v4
+        with:
+          path: data/molise.db
+          key: molise-db-${{ github.run_id }}
+          restore-keys: molise-db-
+
+      - name: Ciclo
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_DA:  ${{ secrets.EMAIL_DA }}
+          EMAIL_A:   ${{ secrets.EMAIL_A }}
+        run: |
+          python -u pipeline/ingest.py --tutti
+          python -u pipeline/collega_atti.py --giorni 45
+          python -u pipeline/recupera.py --limite 200
+          python -u pipeline/messaggio.py --giorni 75
+          python -u pipeline/sito.py --giorni 90
+
+      - name: Email del lunedì
+        if: success()
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_DA:  ${{ secrets.EMAIL_DA }}
+          EMAIL_A:   ${{ secrets.EMAIL_A }}
+        run: |
+          if [ "$(date +%u)" = "1" ]; then python -u pipeline/invia_email.py; fi
+
+      # Il messaggio e la pagina sono rigenerabili, ma tenerli come artefatto
+      # permette di scaricarli anche se l'email non parte.
+      - name: Conserva gli esiti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: esiti
+          path: |
+            data/messaggio_settimanale.txt
+            sito/index.html
+          retention-days: 14
