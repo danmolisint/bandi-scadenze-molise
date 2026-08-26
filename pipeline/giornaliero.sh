@@ -64,6 +64,13 @@ PY=$(command -v python3)
     fi
     # se un giorno configuri SMTP, arriva anche l'email
     "$PY" -u pipeline/invia_email.py 2>/dev/null || true
+
+    # Rete di sicurezza che non dipende da nessuna email: una notifica sul Mac.
+    # Se GitHub cambia le impostazioni, se la posta finisce nello spam, se
+    # Brevo non è configurato — questa arriva comunque.
+    VOCI=$(grep -c '^[🔴🟠🟢]' data/messaggio_settimanale.txt 2>/dev/null || echo 0)
+    URGENTI=$(grep -c 'scade OGGI\|scade DOMANI' data/messaggio_settimanale.txt 2>/dev/null || echo 0)
+    /usr/bin/osascript -e "display notification \"$VOCI scadenze pronte, $URGENTI urgenti. Il testo è nella issue su GitHub.\" with title \"Bandi e scadenze Molise\" subtitle \"Messaggio del lunedì\" sound name \"Glass\"" 2>/dev/null || true
   fi
   echo "=========== fine $(date '+%H:%M') ==========="
 } >> "$LOG" 2>&1
