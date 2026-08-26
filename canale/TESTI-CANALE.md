@@ -6,11 +6,12 @@ Bandi e scadenze Molise
 ```
 
 ## Descrizione
-*Si vede PRIMA di seguire: nella ricerca e nell'anteprima. Deve far riconoscere
-un bisogno, non spiegare un progetto.*
+*Si vede PRIMA di seguire: nella ricerca e nell'anteprima. Si legge INSIEME al
+nome, quindi non deve ripeterlo: apre con la portata — «136 comuni» è la frase
+che fa pensare «allora c'è anche il mio» — e la mette a terra con gli esempi.*
 
 ```
-Trasporto scolastico, mense, borse di studio, contributi: le scadenze aperte nei comuni del Molise, raccolte dai loro siti e dagli albi pretori. Un riepilogo ogni lunedì. Ogni voce ha il link all'atto originale. Servizio indipendente, non ufficiale.
+Tutti gli avvisi con scadenza aperta nei 136 comuni del Molise: trasporto scolastico, mense, borse di studio, contributi. Un riepilogo ogni lunedì, con il link all'atto originale di ogni voce. Servizio indipendente, non ufficiale.
 ```
 
 ## Primo post — da FISSARE
