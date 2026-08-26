@@ -50,7 +50,36 @@ jobs:
           python -u pipeline/messaggio.py --giorni 75
           python -u pipeline/sito.py --giorni 90
 
-      - name: Email del lunedì
+      # Recapito senza credenziali: GitHub apre una issue e notifica per email
+      # da solo. Se un giorno configuri SMTP, lo step successivo lo scavalca.
+      - name: Messaggio del lunedì come issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date +%u)" != "1" ]; then echo "non è lunedì, salto"; exit 0; fi
+          if [ ! -s data/messaggio_settimanale.txt ]; then echo "nessun messaggio"; exit 0; fi
+          VOCI=$(grep -c '^[🔴🟠🟢]' data/messaggio_settimanale.txt || echo 0)
+          {
+            echo "Messaggio pronto da copiare nel canale WhatsApp."
+            echo "Rileggilo prima di pubblicare: è l'ultimo controllo umano."
+            echo
+            echo '```'
+            cat data/messaggio_settimanale.txt
+            echo '```'
+            echo
+            echo "---"
+            echo "Chiudi questa issue dopo aver pubblicato."
+          } > /tmp/corpo.md
+          gh issue create \
+            --title "Scadenze Molise — $(date +%d/%m), $VOCI voci" \
+            --body-file /tmp/corpo.md \
+            --label "messaggio" 2>/dev/null \
+          || gh issue create \
+            --title "Scadenze Molise — $(date +%d/%m), $VOCI voci" \
+            --body-file /tmp/corpo.md
+
+      - name: Email del lunedì (solo se SMTP configurato)
         if: success()
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -60,7 +89,11 @@ jobs:
           EMAIL_DA:  ${{ secrets.EMAIL_DA }}
           EMAIL_A:   ${{ secrets.EMAIL_A }}
         run: |
-          if [ "$(date +%u)" = "1" ]; then python -u pipeline/invia_email.py; fi
+          if [ -n "$SMTP_HOST" ] && [ "$(date +%u)" = "1" ]; then
+            python -u pipeline/invia_email.py
+          else
+            echo "SMTP non configurato o non è lunedì: salto (la issue fa da recapito)"
+          fi
 
       # Il messaggio e la pagina sono rigenerabili, ma tenerli come artefatto
       # permette di scaricarli anche se l'email non parte.
