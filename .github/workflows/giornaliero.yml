@@ -36,6 +36,7 @@ jobs:
           restore-keys: molise-db-
 
       - name: Ciclo
+        continue-on-error: true
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -44,9 +45,15 @@ jobs:
           EMAIL_DA:  ${{ secrets.EMAIL_DA }}
           EMAIL_A:   ${{ secrets.EMAIL_A }}
         run: |
-          python -u pipeline/ingest.py --tutti
-          python -u pipeline/collega_atti.py --giorni 45
-          python -u pipeline/recupera.py --limite 200
+          # Ogni passo ha un tetto di tempo proprio. Senza, alla prima
+          # esecuzione (database vuoto) l'ingestione da sola può esaurire il
+          # limite del job: il job verrebbe ucciso PRIMA di salvare la cache, e
+          # la notte dopo ripartirebbe da zero — un ciclo che non finisce mai.
+          # Con i tetti, quel che è fatto resta fatto e la notte dopo prosegue.
+          timeout 150m python -u pipeline/ingest.py --tutti      || echo "ingest: tempo esaurito, riprende domani"
+          timeout 110m python -u pipeline/collega_atti.py --giorni 45 || echo "collegamento: tempo esaurito, riprende domani"
+          timeout  35m python -u pipeline/recupera.py --limite 200   || echo "recupero: tempo esaurito, riprende domani"
+          # questi due sono veloci e devono girare sempre
           python -u pipeline/messaggio.py --giorni 75
           python -u pipeline/sito.py --giorni 90
 
