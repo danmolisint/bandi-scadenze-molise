@@ -8,10 +8,11 @@ Bandi e scadenze Molise
 ## Descrizione
 *Si vede PRIMA di seguire: nella ricerca e nell'anteprima. Si legge INSIEME al
 nome, quindi non deve ripeterlo: apre con la portata — «136 comuni» è la frase
-che fa pensare «allora c'è anche il mio» — e la mette a terra con gli esempi.*
+che fa pensare «allora c'è anche il mio» — e la mette a terra con gli esempi. «Contributi» viene per primo perché è
+l'unica categoria senza stagione: la scuola domina ad agosto, non a novembre.*
 
 ```
-Tutti gli avvisi con scadenza aperta nei 136 comuni del Molise: trasporto scolastico, mense, borse di studio, contributi. Un riepilogo ogni lunedì, con il link all'atto originale di ogni voce. Servizio indipendente, non ufficiale.
+Tutti gli avvisi con scadenza aperta nei 136 comuni del Molise: contributi, trasporto scolastico, mense, borse di studio. Un riepilogo ogni lunedì, con il link all'atto originale di ogni voce. Servizio indipendente, non ufficiale.
 ```
 
 ## Primo post — da FISSARE
