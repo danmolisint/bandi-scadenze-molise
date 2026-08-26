@@ -1,9 +1,17 @@
 name: Ciclo giornaliero
 
+# ⚠️ LA PIANIFICAZIONE NOTTURNA È DISATTIVATA, ed è una scelta misurata.
+#
+# I siti dei comuni molisani rispondono diversamente a un IP di datacenter:
+# connessione chiusa, oppure pagine che non contengono i link attesi. Su 8
+# comuni di prova, 8 riusciti da una rete residenziale e 0 da qui. Il primo
+# ciclo su Actions ha raccolto 881 documenti invece di 28.000, e non ha
+# trovato un solo atto.
+#
+# La raccolta gira sul Mac tramite launchd (`pipeline/giornaliero.sh`).
+# Questo workflow resta utile solo per lanci manuali di verifica.
 on:
-  schedule:
-    - cron: "30 4 * * *"      # 06:30 in Italia d'estate, 05:30 d'inverno
-  workflow_dispatch:           # per lanciarlo a mano quando serve
+  workflow_dispatch:
 
 concurrency:
   group: ciclo                 # mai due esecuzioni sovrapposte sullo stesso DB
