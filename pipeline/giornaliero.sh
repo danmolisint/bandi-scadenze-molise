@@ -16,10 +16,12 @@ PY=$(command -v python3)
   # NB: macOS non ha `timeout` (è GNU coreutils). Serve una funzione propria.
   con_tetto() {
     local minuti=$1; shift
-    "$@" & local pid=$!
+    set +m                     # senza questo bash annuncia "Terminated: 15"
+    "$@" & local pid=$!        # quando chiude il guardiano: sembra un guasto
     ( sleep $((minuti*60)); kill -TERM $pid 2>/dev/null ) & local guardia=$!
     wait $pid 2>/dev/null; local esito=$?
     kill -TERM $guardia 2>/dev/null
+    wait $guardia 2>/dev/null
     return $esito
   }
 
