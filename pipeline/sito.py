@@ -19,6 +19,7 @@ Uso: python3 pipeline/sito.py [--giorni N]
 import sys, re, html, sqlite3, pathlib, datetime
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
+CANALE = "https://whatsapp.com/channel/0029Vb99S1l9MF98stPcAd1C"
 sys.path.insert(0, str(RADICE / "pipeline"))
 from messaggio import pulisci, data_lunga, MESI
 
@@ -57,6 +58,10 @@ h1{font-size:1.75rem;line-height:1.2;margin:0 0 .4rem;letter-spacing:-.015em}
 .fonte a{color:var(--accento);text-decoration:none;border-bottom:1px solid transparent}
 .fonte a:hover,.fonte a:focus{border-bottom-color:var(--accento)}
 .vuoto{color:var(--tenue);padding:2rem 0;text-align:center}
+.canale{display:inline-block;margin:0 0 1.75rem;padding:.6rem 1.1rem;
+  border:1px solid var(--accento);border-radius:99px;color:var(--accento);
+  text-decoration:none;font-size:.92rem;font-weight:600}
+.canale:hover,.canale:focus{background:var(--accento);color:var(--sfondo)}
 footer{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--bordo);
   color:var(--tenue);font-size:.85rem}
 footer p{margin:.5rem 0}
@@ -144,6 +149,10 @@ def genera(giorni=90):
 <input id="cerca" class="cerca" type="search" placeholder="Cerca il tuo comune…" autocomplete="off">
 <p id="conteggio" class="conteggio">{len(righe)} scadenze aperte</p>
 
+<a class="canale" href="{e(CANALE)}" rel="noopener">
+  Ricevile ogni lunedì su WhatsApp →
+</a>
+
 {chr(10).join(voci)}
 
 <p id="vuoto" class="vuoto" hidden>Nessuna scadenza corrisponde alla ricerca.</p>
@@ -171,7 +180,8 @@ def genera(giorni=90):
   <p>Le informazioni sono estratte da documenti pubblici con software automatico
   a regole deterministiche, <strong>non</strong> con sistemi di intelligenza
   artificiale. Se in futuro verranno impiegati sistemi di IA, sarà indicato qui.</p>
-  <p>Segnalazioni e correzioni: <a href="mailto:daniel.molisnt@hotmail.com">daniel.molisnt@hotmail.com</a></p>
+  <p>Canale WhatsApp: <a href="{e(CANALE)}" rel="noopener">Bandi e scadenze Molise</a><br>
+  Segnalazioni e correzioni: <a href="mailto:daniel.molisnt@hotmail.com">daniel.molisnt@hotmail.com</a></p>
 </footer>
 </div>
 <script>{JS}</script>

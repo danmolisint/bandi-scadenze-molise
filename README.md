@@ -5,6 +5,8 @@ gli avvisi e i contributi con scadenza aperta — trasporto scolastico, mense,
 borse di studio, rimborsi, sostegno alle famiglie — e li segnala prima che
 scadano.
 
+📱 **Canale WhatsApp:** <https://whatsapp.com/channel/0029Vb99S1l9MF98stPcAd1C>
+
 Servizio **indipendente e non ufficiale**. Fa fede sempre l'atto originale
 pubblicato dal Comune, linkato in ogni voce.
 
