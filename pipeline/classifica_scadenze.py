@@ -49,6 +49,19 @@ POSITIVI = [
     (r"present\w+\s+entro\s+(?:e\s+non\s+oltre\s+)?il", 3, "presentare entro il"),
 ]
 
+# --- CHI deve presentare? Un termine può essere autentico e riguardare il
+# COMUNE, non il cittadino: la delibera con cui l'ente si candida a un bando
+# ministeriale ha un termine perentorio e un orario, quindi supera ogni prova
+# formale — ma pubblicarla in un canale per famiglie è rumore che erode fiducia.
+DESTINATARIO_ENTE = [
+    (r"portale\s+bandi\s+della\s+direzione\s+generale", 5, "candidatura dell'ente al ministero"),
+    (r"(?:approvazione\s+della\s+)?candidatura\s+del\s+progetto", 4, "candidatura di progetto"),
+    (r"quest[ao]\s+amministrazione\s+(?:intende|partecipa|si\s+candida)", 4, "è l'ente a partecipare"),
+    (r"il\s+comune\s+(?:di\s+\w+\s+)?(?:intende\s+)?(?:partecipar|candidar)", 4, "è il comune a candidarsi"),
+    (r"deliberazione\s+di\s+giunta.{0,60}candidatur", 3, "delibera di candidatura"),
+    (r"quadro\s+economico\s+e\s+dell.{0,3}impegno", 3, "atto interno di progetto"),
+]
+
 # --- ciò che indica tutt'altro
 NEGATIVI = [
     (r"\bd\.?u\.?r\.?c\.?\b|INPS_|INAIL_", 5, "DURC"),
@@ -87,6 +100,11 @@ def classifica(contesto):
     for rx, peso, nome in NEGATIVI:
         if re.search(rx, t, re.I):
             punti -= peso; motivi.append("−" + nome)
+    # Il destinatario pesa quanto la natura del termine: un termine vero ma
+    # rivolto all'ente non appartiene a un canale per cittadini.
+    for rx, peso, nome in DESTINATARIO_ENTE:
+        if re.search(rx, t, re.I):
+            punti -= peso; motivi.append("⊘" + nome)
 
     if punti >= 4:
         return "presentazione", min(0.95, 0.70 + 0.05 * punti), motivi
