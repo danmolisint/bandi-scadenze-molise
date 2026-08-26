@@ -119,10 +119,19 @@ def main():
     # Un numero sbagliato in fondo al messaggio distrugge tutto cio' che sta sopra.
     tot_com = cx.execute("""SELECT count(DISTINCT comune_istat) FROM fonte
                             WHERE attiva=1 AND ultimo_esito IN ('ok','vuoto')""").fetchone()[0]
+    # Il messaggio viaggia da solo: viene inoltrato senza il post fissato, quindi
+    # chi lo riceve di terza mano non vede il disclaimer completo. Le due righe
+    # che devono esserci SEMPRE sono "non ufficiale" e "verifica sull'atto".
     out.append("—")
-    out.append(f"Raccolte automaticamente dagli albi pretori di {tot_com} comuni molisani.")
-    out.append("Le date sono estratte con strumenti automatici e possono contenere errori: "
-               "prima di agire, verifica sempre sull'atto originale che trovi nel link.")
+    out.append(f"Servizio indipendente, NON ufficiale. Non è gestito né approvato "
+               f"da alcun Comune o dalla Regione Molise.")
+    out.append(f"Scadenze raccolte automaticamente dai siti e dagli albi pretori di "
+               f"{tot_com} comuni molisani, con software a regole (non IA).")
+    out.append("Date e contenuti possono essere imprecisi o incompleti: fa fede "
+               "l'atto originale del Comune, che trovi nel link di ogni voce. "
+               "Verificalo prima di presentare una domanda.")
+    out.append("L'assenza di un avviso qui non significa che non esista.")
+    out.append("Info e segnalazioni: daniel.molisnt@hotmail.com")
     testo = "\n".join(out)
 
     nome = "messaggio_mirato.txt" if filtro else "messaggio_settimanale.txt"
