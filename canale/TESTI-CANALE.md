@@ -47,7 +47,7 @@ L'assenza di un avviso da questo canale non significa che non esista: non tutti 
 
 Chi gestisce questo canale non risponde di errori, omissioni o ritardi, né delle conseguenze derivanti dall'uso delle informazioni pubblicate.
 
-Contenuti elaborati con l'ausilio di sistemi di intelligenza artificiale, ai sensi della legge 132/2025.
+Le informazioni sono estratte da documenti pubblici con software automatico a regole deterministiche, non con sistemi di intelligenza artificiale. Se in futuro verranno impiegati sistemi di IA, sarà indicato qui.
 ```
 
 ## Icona

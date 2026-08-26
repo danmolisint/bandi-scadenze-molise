@@ -168,8 +168,9 @@ def genera(giorni=90):
   <p>I dati provengono dagli albi pretori e dai siti istituzionali dei comuni
   molisani, tutti documenti pubblici. Questa pagina non sostituisce le fonti
   ufficiali: le rende trovabili.</p>
-  <p>Contenuti elaborati con l'ausilio di sistemi di intelligenza artificiale,
-  ai sensi della legge 132/2025.</p>
+  <p>Le informazioni sono estratte da documenti pubblici con software automatico
+  a regole deterministiche, <strong>non</strong> con sistemi di intelligenza
+  artificiale. Se in futuro verranno impiegati sistemi di IA, sarà indicato qui.</p>
   <p>Segnalazioni e correzioni: <a href="mailto:daniel.molisnt@hotmail.com">daniel.molisnt@hotmail.com</a></p>
 </footer>
 </div>
